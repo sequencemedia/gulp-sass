@@ -1,6 +1,6 @@
 {
   "name": "@sequencemedia/gulp-sass",
-  "version": "1.0.318",
+  "version": "1.0.319",
   "description": "SASS for Gulp",
   "keywords": [
     "gulp plugin",
