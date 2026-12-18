@@ -36,7 +36,7 @@
     "lodash.clonedeep": "^4.5.0",
     "plugin-error": "^2.0.1",
     "replace-ext": "^2.0.0",
-    "strip-ansi": "^7.2.0",
+    "strip-ansi": "^8.0.0",
     "vinyl-sourcemaps-apply": "^0.2.1"
   },
   "devDependencies": {
